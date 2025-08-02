@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.about {
+      padding: 60px 20px;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+    .about h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+    .about p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+      color: #555;
+    }
+.about-img img {
+  width: 260px;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px #0002;
+}
+.about-img img {
+    width: 100%;
+    height: auto;
+    max-width: 320px;
+  }
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    padding: 24px 10px;
+    gap: 24px;
+  }
+}
+ @media  screen and (max-width:1500px){
+ .banner{
+    grid-template-columns: repeat(1,1fr);
+ }
